@@ -30,7 +30,7 @@ def img_inf(img):
 
 
 image_examples = [
-    [os.path.join(BASE_DIR, "sample", "dog.jpg")],
+    [os.path.join(BASE_DIR, "sample", "Estudiante1.jpeg")],
 ]
 image_examples = [ex for ex in image_examples if os.path.exists(ex[0])] or None
 
@@ -94,8 +94,8 @@ def vid_inf(vid):
 
 
 video_examples = [
-    [os.path.join(BASE_DIR, "sample", "video_1.mp4")],
-    [os.path.join(BASE_DIR, "sample", "person.mp4")],
+    [os.path.join(BASE_DIR, "sample", "Estudiante.mp4")],
+    [os.path.join(BASE_DIR, "sample", "Estudiante2.mp4")],
 ]
 video_examples = [ex for ex in video_examples if os.path.exists(ex[0])] or None
 
